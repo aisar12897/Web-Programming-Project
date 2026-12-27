@@ -1,0 +1,19 @@
+# Local database credentials and environment settings
+/config/database.php
+.env
+.env.*
+!.env.example
+
+# Local tooling, logs and editor files
+node_modules/
+vendor/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated submission packages and local test output
+/output/
+/tmp/
+*.zip
